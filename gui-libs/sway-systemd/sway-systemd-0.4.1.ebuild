@@ -1,9 +1,9 @@
-# Copyright 2023 Thomas Schneider <qsx@chaotikum.eu>
+# Copyright 2026 Thomas Schneider <qsx@chaotikum.eu>
 # Licensed under the EUPL
 
 EAPI=8
 
-PYTHON_COMPAT=( python3_{10..11} )
+PYTHON_COMPAT=( python3_{10..13} )
 inherit meson python-single-r1
 
 DESCRIPTION="Systemd integration for Sway session"
